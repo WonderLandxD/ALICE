@@ -1,6 +1,6 @@
 # ALICE
 
-[Model weights](https://huggingface.co/JWonderLand/ALICE) | [Preprint paper (Coming soon)] 
+[Model weights](https://huggingface.co/JWonderLand/ALICE) | [Preprint paper](https://arxiv.org/abs/2607.09526)
 
 ## Introduction
 
