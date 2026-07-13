@@ -87,3 +87,19 @@ image_preprocess = transforms.Compose([
 ## License
 
 CC-BY-NC-ND-4.0
+
+## Citation
+
+If ALICE is helpful to your research, please consider citing our work:
+
+```
+@misc{li2026alice,
+      title={ALICE: Learning a General-Purpose Pathology Foundation Model from Vision, Vision-Language, and Slide-Level Experts}, 
+      author={Jiawen Li and Tian Guan and Huijuan Shi and Xitong Ling and Mingxi Fu and Anjia Han and Chao He and Yonghong He},
+      year={2026},
+      eprint={2607.09526},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2607.09526}, 
+}
+```
