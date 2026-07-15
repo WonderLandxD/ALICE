@@ -1,3 +1,8 @@
+<img src="alice_logo.png"
+     alt="ALICE pathology foundation model logo"
+     align="right"
+     width="240">
+
 # ALICE
 
 [Model weights](https://huggingface.co/JWonderLand/ALICE) | [Preprint paper](https://arxiv.org/abs/2607.09526)
