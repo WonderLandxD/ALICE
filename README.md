@@ -1,13 +1,13 @@
-<img src="alice_logo.png"
-     alt="ALICE pathology foundation model logo"
-     align="right"
-     width="240">
-
 # ALICE
 
 [Model weights](https://huggingface.co/JWonderLand/ALICE) | [Preprint paper](https://arxiv.org/abs/2607.09526)
 
 ## Introduction
+
+<img src="alice_logo.png"
+     alt="ALICE pathology foundation model logo"
+     align="right"
+     width="300">
 
 ALICE (**A**gglomerative **L**earning via **I**ntegrated **C**omputational pathology **E**mbedding) is a unified general-purpose pathology foundation model trained through multi-stage agglomerative distillation, which sequentially distills eight vision-only, vision-language, and slide-level teacher models into dedicated modules of a single backbone. It provides a unified representation for ROI tissue analysis, vision-language multimodal understanding, and whole-slide clinical assessment, achieving the best average rank among task-matched pathology foundation models across 21 task scenarios, 96 downstream tasks, and 48 data sources.
 
