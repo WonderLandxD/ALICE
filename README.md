@@ -39,6 +39,10 @@ Using ALICE to extract tile-level image features, language-aligned image feature
 ```python
 import torch
 from PIL import Image
+from huggingface_hub import login
+from transformers import AutoModel
+
+alice = AutoModel.from_pretrained("JWonderLand/ALICE", trust_remote_code=True).eval()
 
 example_image_path = './example.jpg'
 
