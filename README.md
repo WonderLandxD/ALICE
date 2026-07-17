@@ -17,8 +17,6 @@ The ALICE model includes three types of inference:
 - `vl_stage`: maps ALICE vision features to vision-language teacher-head features.
 - `slide_stage`: aggregates patch-level ALICE features into slide-level features.
 
-Model weights and Hugging Face `AutoModel` loading code are hosted at:
-
 ## Quick Start
 
 Installation
