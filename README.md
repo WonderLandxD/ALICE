@@ -2,6 +2,9 @@
 
 [Model weights](https://huggingface.co/JWonderLand/ALICE) | [Preprint paper](https://arxiv.org/abs/2607.09526)
 
+Note: The licenses of the pretrained teacher models do not allow us to release the ALICE model weights on Hugging Face. To request access, contact jw-li24@mails.tsinghua.edu.cn. We will update the training code so that ALICE can be reproduced and will release a version with an open-source license.
+
+
 ## Introduction
 
 <img src="alice_logo.png"
